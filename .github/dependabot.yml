@@ -43,3 +43,14 @@ updates:
         patterns: ["github/codeql-action*"]
       actions:
         update-types: [minor, patch]
+
+  # The Rust release in rust-toolchain.toml. A PR of its own, so the lints that come
+  # with a new release can be fixed there without holding anything else up.
+  - package-ecosystem: rust-toolchain
+    directory: "/"
+    schedule:
+      interval: weekly
+      day: monday
+    labels: [dependencies, rust]
+    commit-message:
+      prefix: "deps"

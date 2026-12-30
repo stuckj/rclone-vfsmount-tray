@@ -172,7 +172,7 @@ is the test.
 
 **`gh issue view`, `gh pr view` and `gh pr edit` fail against this repo.** All three hit
 the deprecated projects-classic GraphQL field, which `.github/workflows/project-add.yml`
-puts issues and PRs on. Each exits 1 printing only the deprecation notice, and `gh pr edit`
+puts issues on. Each exits 1 printing only the deprecation notice, and `gh pr edit`
 **discards the edit** — measured on #78, where the title was unchanged afterwards. Use
 REST:
 

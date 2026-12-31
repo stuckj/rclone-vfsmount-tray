@@ -17,7 +17,7 @@ cargo test
 That is the whole setup for every crate except the GTK client: they link no system C
 libraries, so nothing needs installing beyond a Rust toolchain.
 
-`rust-toolchain.toml` pins `stable`, so rustup will fetch it regardless of what you have
+`rust-toolchain.toml` pins an exact Rust release, so rustup will fetch it regardless of what you have
 installed. The declared MSRV of **1.87** comes from `zbus` and is checked by its own CI job,
 not by local builds — so a change can pass everything locally and still fail MSRV.
 
